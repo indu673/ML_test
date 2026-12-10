@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 
-model = joblib.load('loan_model.pkl')
+model = joblib.load('loan_model(4).pkl')
 
 
 st.title("Loan Approval Prediction System")
